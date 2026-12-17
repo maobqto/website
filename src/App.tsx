@@ -1,9 +1,14 @@
-function App() {
+import logoSrc from "./assets/logomao.png";
+import { Navbar } from "./components/Navbar";
+
+export default function App() {
   return (
-    <div className="min-h-screen flex items-center justify-center bg-slate-900 text-white">
-      <h1 className="text-3xl font-bold text-indigo-500">Manos a la Obra</h1>
+    <div className="min-h-screen bg-slate-950">
+      <Navbar
+        logoSrc={logoSrc}
+        onRegisterClick={() => console.log("Abrir registro")}
+        onUserClick={() => console.log("Abrir perfil de usuario")}
+      />
     </div>
   );
 }
-
-export default App;
